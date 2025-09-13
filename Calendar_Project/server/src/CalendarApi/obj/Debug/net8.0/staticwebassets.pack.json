@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\Calendar_Project\\server\\src\\CalendarApi\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CalendarApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CalendarApi.props",
+      "PackagePath": "build\\CalendarApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CalendarApi.props",
+      "PackagePath": "buildMultiTargeting\\CalendarApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CalendarApi.props",
+      "PackagePath": "buildTransitive\\CalendarApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,6 @@
+F:\Calendar_Project\server\src\CalendarApi\obj\Debug\net7.0\CalendarApi.csproj.AssemblyReference.cache
+F:\Calendar_Project\server\src\CalendarApi\obj\Debug\net7.0\CalendarApi.GeneratedMSBuildEditorConfig.editorconfig
+F:\Calendar_Project\server\src\CalendarApi\obj\Debug\net7.0\CalendarApi.AssemblyInfoInputs.cache
+F:\Calendar_Project\server\src\CalendarApi\obj\Debug\net7.0\CalendarApi.AssemblyInfo.cs
+F:\Calendar_Project\server\src\CalendarApi\obj\Debug\net7.0\CalendarApi.csproj.CoreCompileInputs.cache
+F:\Calendar_Project\server\src\CalendarApi\obj\Debug\net7.0\CalendarApi.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,27 @@
+<Window x:Class="CalendarClientWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Synchronized Calendar - Demo" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <Button x:Name="BtnRefresh" Width="100" Margin="0,0,10,0" Click="BtnRefresh_Click">Refresh</Button>
+            <Button x:Name="BtnCreate" Width="140" Click="BtnCreate_Click">Create Demo Appointment</Button>
+            <TextBlock Margin="10,0,0,0" VerticalAlignment="Center" x:Name="StatusText">Status: Ready</TextBlock>
+        </StackPanel>
+
+        <ListView Grid.Row="1" x:Name="AppointmentsList">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Title" Width="250" DisplayMemberBinding="{Binding Title}" />
+                    <GridViewColumn Header="Start (UTC)" Width="180" DisplayMemberBinding="{Binding StartUtc}" />
+                    <GridViewColumn Header="End (UTC)" Width="180" DisplayMemberBinding="{Binding EndUtc}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Window>

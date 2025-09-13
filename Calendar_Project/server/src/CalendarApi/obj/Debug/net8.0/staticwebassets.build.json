@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "ZwCouy7BTzIr9TreFG/0mViXYQtqBM52eyhMMBg8OcM=",
+  "Source": "CalendarApi",
+  "BasePath": "_content/CalendarApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CalendarApi\\wwwroot",
+      "Source": "CalendarApi",
+      "ContentRoot": "F:\\Calendar_Project\\server\\src\\CalendarApi\\wwwroot\\",
+      "BasePath": "_content/CalendarApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "F:\\Calendar_Project\\server\\src\\CalendarApi\\wwwroot\\index.html",
+      "SourceId": "CalendarApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "F:\\Calendar_Project\\server\\src\\CalendarApi\\wwwroot\\",
+      "BasePath": "_content/CalendarApi",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}
